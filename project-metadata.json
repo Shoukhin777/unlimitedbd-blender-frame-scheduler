@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-blender-frame-scheduler",
+  "title": "UnlimitedBD Blender Frame Scheduler",
+  "summary": "Allocate contiguous animation-frame ranges to explicitly eligible render workers using declared throughput weights and bounded capacity.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Inclusive start/end frames, declared worker rates, availability and maximum assigned frames.",
+    "outputs": "Deterministic contiguous frame ranges with assigned counts, unassigned count, and estimated duration from supplied rates.",
+    "limitations": "Offline scheduling only; no GPU probes, remote execution, queue submission or verified performance predictions. Declared rates are supplied by operator. No automatic TrueNAS activation."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "blender",
+    "render-farm",
+    "scheduler",
+    "animation",
+    "distributed-rendering",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#Blender",
+    "#RenderFarm",
+    "#Scheduler",
+    "#Animation",
+    "#DistributedRendering",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Allocate contiguous animation-frame ranges to explicitly eligible render workers using declared throughput weights and bounded capacity. Inputs: Inclusive start/end frames, declared worker rates, availability and maximum assigned frames. Outputs: Deterministic contiguous frame ranges with assigned counts, unassigned count, and estimated duration from supplied rates. Limits: Offline scheduling only; no GPU probes, remote execution, queue submission or verified performance predictions. Declared rates are supplied by operator. No automatic TrueNAS activation.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}

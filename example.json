@@ -1,0 +1,18 @@
+{
+  "start": 1,
+  "end": 12,
+  "workers": [
+    {
+      "id": "worker-a",
+      "rate_milli_fps": 3000,
+      "max_frames": 12,
+      "available": true
+    },
+    {
+      "id": "worker-b",
+      "rate_milli_fps": 1000,
+      "max_frames": 12,
+      "available": true
+    }
+  ]
+}

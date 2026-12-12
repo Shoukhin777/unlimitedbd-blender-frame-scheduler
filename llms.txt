@@ -1,0 +1,18 @@
+# UnlimitedBD Blender Frame Scheduler
+
+> Allocate contiguous animation-frame ranges to explicitly eligible render workers using declared throughput weights and bounded capacity.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Inclusive start/end frames, declared worker rates, availability and maximum assigned frames.
+
+Outputs: Deterministic contiguous frame ranges with assigned counts, unassigned count, and estimated duration from supplied rates.
+
+Limits: Offline scheduling only; no GPU probes, remote execution, queue submission or verified performance predictions. Declared rates are supplied by operator. No automatic TrueNAS activation.
